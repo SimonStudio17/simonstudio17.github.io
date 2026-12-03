@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official website of SimonStudio17.">
+    <title>SimonStudio17 | Official Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: #ffffff;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            border-bottom: 1px solid #202b40;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #aab4c8;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.2s;
+        }
+
+        nav a:hover {
+            color: #6d96ff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 130px 20px 110px;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 7vw, 65px);
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #638cff;
+        }
+
+        .projects {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 25px 100px;
+        }
+
+        .section-title {
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .project-card {
+            background: #151d32;
+            border: 1px solid #293650;
+            border-radius: 16px;
+            padding: 30px;
+            transition: 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #638cff;
+        }
+
+        .project-card h3 {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: #aab4c8;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #3867f5;
+            color: white;
+            text-decoration: none;
+            padding: 13px 23px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .button:hover {
+            background: #5680ff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #202b40;
+            color: #748099;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 9px;
+                font-size: 14px;
+            }
+
+            .hero {
+                padding: 100px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">SimonStudio17</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to <span>SimonStudio17</span></h1>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="project-card">
+            <h3>Installer Creator</h3>
+
+            <p>
+                Installer Creator is a Python application
+                that allows you to create your own
+                Windows .exe installers.
+            </p>
+
+            <a
+                class="button"
+                href="https://simonstudio17.github.io/InstallerCreator/"
+                target="_blank"
+                rel="noopener noreferrer">
+                View Downloads →
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 SimonStudio17. All rights reserved.
+    </footer>
+
+</body>
+</html>
