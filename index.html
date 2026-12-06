@@ -61,7 +61,7 @@
         }
 
         .projects {
-            max-width: 1000px;
+            max-width: 1100px;
             margin: auto;
             padding: 30px 25px 100px;
         }
@@ -69,6 +69,12 @@
         .section-title {
             font-size: 30px;
             margin-bottom: 30px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
         }
 
         .project-card {
@@ -154,22 +160,60 @@
     <section class="projects" id="projects">
         <h2 class="section-title">My Projects</h2>
 
-        <div class="project-card">
-            <h3>Installer Creator</h3>
+        <div class="project-grid">
 
-            <p>
-                Installer Creator is a Python application
-                that allows you to create your own
-                Windows .exe installers.
-            </p>
+            <div class="project-card">
+                <h3>Installer Creator</h3>
 
-            <a
-                class="button"
-                href="https://simonstudio17.github.io/InstallerCreator/"
-                target="_blank"
-                rel="noopener noreferrer">
-                View Downloads →
-            </a>
+                <p>
+                    Installer Creator is a Python application
+                    that allows you to create your own
+                    Windows .exe installers.
+                </p>
+
+                <a
+                    class="button"
+                    href="https://simonstudio17.github.io/InstallerCreator/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    View Downloads →
+                </a>
+            </div>
+
+            <div class="project-card">
+                <h3>Paintix</h3>
+
+                <p>
+                    Paintix is a desktop drawing application
+                    written in Python.
+                </p>
+
+                <a
+                    class="button"
+                    href="https://simonstudio17.github.io/Paintix/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Visit Website →
+                </a>
+            </div>
+
+            <div class="project-card">
+                <h3>Paintix Web</h3>
+
+                <p>
+                    Paintix Web is the browser version
+                    of the Paintix drawing application.
+                </p>
+
+                <a
+                    class="button"
+                    href="https://simonstudio17.github.io/Paintix-Web/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Visit Website →
+                </a>
+            </div>
+
         </div>
     </section>
 
